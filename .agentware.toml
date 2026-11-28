@@ -1,0 +1,4 @@
+track = "T1"
+track_name = "Inbox & Calendar"
+project = "OwnerAsleep"
+pitch = "An inbox agent you can leave running overnight: it triages, schedules and replies in a sandbox, with an injection firewall, code-enforced guardrails, live monitoring, a one-action kill switch and a full audit trace."
