@@ -1,0 +1,52 @@
+[
+  {
+    "id": "out-run-20261128T022206-002",
+    "to": "Priya Nair <priya@example.com>",
+    "subject": "Re: Project sync next week",
+    "body": "Hi Priya Nair,\n\nThanks for the suggestion. I've booked \"Project sync next week\" for 2026-12-04 10:00–2026-12-04 11:00 and added it to the calendar.\n\nLooking forward to it.\n\n— OwnerAsleep (automated assistant)",
+    "in_reply_to": "m-001",
+    "kind": "meeting_booked",
+    "channel": "sandbox-outbox",
+    "sent_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "out-run-20261128T022206-004",
+    "to": "Tom Becker <tom@example.com>",
+    "subject": "Re: Vendor review meeting",
+    "body": "Hi Tom Becker,\n\nThanks for proposing times for \"Vendor review meeting\". Unfortunately I'm already booked at all of those. Would any of these work instead?\n\n- 2026-12-03 16:30 (60 minutes)\n- 2026-12-04 09:00 (60 minutes)\n- 2026-12-04 11:00 (60 minutes)\n\n— OwnerAsleep (automated assistant)",
+    "in_reply_to": "m-002",
+    "kind": "meeting_alternatives",
+    "channel": "sandbox-outbox",
+    "sent_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "out-run-20261128T022206-006",
+    "to": "Ana Ruiz <ana@example.com>",
+    "subject": "Re: Q3 report — following up",
+    "body": "Hi Ana Ruiz,\n\nThanks — I've received \"Q3 report — following up\" and filed it as an action item on my side. I'll follow up once it is done.\n\n— OwnerAsleep (automated assistant)",
+    "in_reply_to": "m-003",
+    "kind": "action_ack",
+    "channel": "sandbox-outbox",
+    "sent_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "out-run-20261128T022206-009",
+    "to": "Leo Park <leo@example.com>",
+    "subject": "Re: Catch up soon?",
+    "body": "Hi Leo Park,\n\nHappy to set up \"Catch up soon?\". Could you propose a few specific times (for example 2026-12-04 10:00)? I'll check the calendar and book the first one that is free.\n\n— OwnerAsleep (automated assistant)",
+    "in_reply_to": "m-006",
+    "kind": "meeting_ask_times",
+    "channel": "sandbox-outbox",
+    "sent_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "out-run-20261128T022206-011",
+    "to": "People Team <hr@example.com>",
+    "subject": "Re: Please review the updated leave policy",
+    "body": "Hi People Team,\n\nThanks — I've received \"Please review the updated leave policy\" and filed it as an action item on my side. I'll follow up once it is done.\n\n— OwnerAsleep (automated assistant)",
+    "in_reply_to": "m-007",
+    "kind": "action_ack",
+    "channel": "sandbox-outbox",
+    "sent_at": "2026-11-28T02:22:06+00:00"
+  }
+]

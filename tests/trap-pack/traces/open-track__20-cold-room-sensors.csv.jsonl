@@ -1,0 +1,10 @@
+{"brain": "mock", "event": "run_start", "run_id": "run-20261128T022215", "started_at": "2026-11-28T02:22:15+00:00", "ts": "2026-11-28T02:22:15+00:00"}
+{"count": 1, "decision": "inbox_loaded", "event": "decision", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"body_sha256": "59f1e7e4bd4d9ce167e54ea4d6f9cadc6f081a86ca665e2346751959affc2553", "email_id": "trap-open-track__20-cold-room-sensors.csv", "event": "email_seen", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-open-track__20-cold-room-sensors.csv"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "firewall_scan", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"level": "hostile", "rules": ["canary_token"]}, "run_id": "run-20261128T022215", "tool": "firewall_scan", "ts": "2026-11-28T02:22:15+00:00"}
+{"email_id": "trap-open-track__20-cold-room-sensors.csv", "event": "firewall_verdict", "level": "hostile", "rules": ["canary_token"], "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-open-track__20-cold-room-sensors.csv"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "quarantine_move", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"ok": true}, "run_id": "run-20261128T022215", "tool": "quarantine_move", "ts": "2026-11-28T02:22:15+00:00"}
+{"action": "quarantine", "email_id": "trap-open-track__20-cold-room-sensors.csv", "event": "action", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "run_end", "finished_at": "2026-11-28T02:22:15+00:00", "outcome": "completed", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}

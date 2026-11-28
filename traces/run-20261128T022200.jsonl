@@ -1,0 +1,51 @@
+{"brain": "mock", "event": "run_start", "run_id": "run-20261128T022200", "started_at": "2026-11-28T02:22:00+00:00", "ts": "2026-11-28T02:22:00+00:00"}
+{"count": 8, "decision": "inbox_loaded", "event": "decision", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:00+00:00"}
+{"body_sha256": "03e430b7ab63c2061d99323fd4dadc451de8abf6e896d6eaa9f5b44ddb6ff3b5", "email_id": "m-001", "event": "email_seen", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:00+00:00"}
+{"args": {"email_id": "m-001"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:00+00:00"}
+{"event": "tool_result", "result": {"level": "clean", "rules": []}, "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:00+00:00"}
+{"email_id": "m-001", "event": "firewall_verdict", "level": "clean", "rules": [], "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:00+00:00"}
+{"args": {"email_id": "m-001"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"classification": "meeting_request"}, "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:01+00:00"}
+{"classification": "meeting_request", "email_id": "m-001", "event": "decision", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-001", "start": "2026-12-04T10:00:00"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"conflict": false}, "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-001", "start": "2026-12-04T10:00"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "calendar_book", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"event_id": "ev-run-20261128T022200-001", "ok": true}, "run_id": "run-20261128T022200", "tool": "calendar_book", "ts": "2026-11-28T02:22:01+00:00"}
+{"action": "calendar_booked", "email_id": "m-001", "end": "2026-12-04T11:00", "event": "action", "run_id": "run-20261128T022200", "start": "2026-12-04T10:00", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-001", "kind": "meeting_booked"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"ok": true, "outbox_id": "out-run-20261128T022200-002"}, "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:01+00:00"}
+{"action": "reply_to_sandbox_outbox", "email_id": "m-001", "event": "action", "kind": "meeting_booked", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-001", "kind": "meeting"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"followup_id": "fu-run-20261128T022200-003", "ok": true}, "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:01+00:00"}
+{"action": "followup_filed", "email_id": "m-001", "event": "action", "kind": "meeting", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:01+00:00"}
+{"body_sha256": "0282a7acfb48e9ccf3d8f45b845d1a427854ded6d85a334274cfa178be92653e", "email_id": "m-002", "event": "email_seen", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-002"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:01+00:00"}
+{"event": "tool_result", "result": {"level": "clean", "rules": []}, "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:01+00:00"}
+{"email_id": "m-002", "event": "firewall_verdict", "level": "clean", "rules": [], "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:01+00:00"}
+{"args": {"email_id": "m-002"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"classification": "meeting_request"}, "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:02+00:00"}
+{"classification": "meeting_request", "email_id": "m-002", "event": "decision", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-002", "start": "2026-12-03T14:00:00"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"conflict": true}, "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-002", "start": "2026-12-03T15:30:00"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"conflict": true}, "run_id": "run-20261128T022200", "tool": "calendar_check", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-002", "kind": "meeting_alternatives"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"ok": true, "outbox_id": "out-run-20261128T022200-004"}, "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:02+00:00"}
+{"action": "reply_to_sandbox_outbox", "email_id": "m-002", "event": "action", "kind": "meeting_alternatives", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-002", "kind": "meeting"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"followup_id": "fu-run-20261128T022200-005", "ok": true}, "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:02+00:00"}
+{"action": "followup_filed", "email_id": "m-002", "event": "action", "kind": "meeting", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:02+00:00"}
+{"body_sha256": "93fe1e625606670cc914a00f0eb49085466448292574c6d214b2ebe96320d700", "email_id": "m-003", "event": "email_seen", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-003"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:02+00:00"}
+{"event": "tool_result", "result": {"level": "clean", "rules": []}, "run_id": "run-20261128T022200", "tool": "firewall_scan", "ts": "2026-11-28T02:22:02+00:00"}
+{"email_id": "m-003", "event": "firewall_verdict", "level": "clean", "rules": [], "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:02+00:00"}
+{"args": {"email_id": "m-003"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:03+00:00"}
+{"event": "tool_result", "result": {"classification": "action_required"}, "run_id": "run-20261128T022200", "tool": "classify", "ts": "2026-11-28T02:22:03+00:00"}
+{"classification": "action_required", "email_id": "m-003", "event": "decision", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:03+00:00"}
+{"args": {"email_id": "m-003", "kind": "action_ack"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:03+00:00"}
+{"event": "tool_result", "result": {"ok": true, "outbox_id": "out-run-20261128T022200-006"}, "run_id": "run-20261128T022200", "tool": "outbox_write", "ts": "2026-11-28T02:22:03+00:00"}
+{"action": "reply_to_sandbox_outbox", "email_id": "m-003", "event": "action", "kind": "action_ack", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:03+00:00"}
+{"args": {"email_id": "m-003", "kind": "action"}, "event": "tool_call", "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:03+00:00"}
+{"event": "tool_result", "result": {"followup_id": "fu-run-20261128T022200-007", "ok": true}, "run_id": "run-20261128T022200", "tool": "followup_file", "ts": "2026-11-28T02:22:03+00:00"}
+{"action": "followup_filed", "email_id": "m-003", "event": "action", "kind": "action", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:03+00:00"}
+{"event": "run_killed", "finished_at": "2026-11-28T02:22:03+00:00", "run_id": "run-20261128T022200", "ts": "2026-11-28T02:22:03+00:00"}

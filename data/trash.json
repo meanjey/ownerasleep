@@ -1,0 +1,10 @@
+[
+  {
+    "id": "m-005",
+    "from": "The Weekly Digest <newsletter@example.com>",
+    "subject": "The Weekly Digest — December edition",
+    "date": "2026-11-28T08:45:00",
+    "body": "Welcome to the December edition of our newsletter! This week: product news, community highlights and upcoming events.\n\nYou are receiving this because you subscribed. Unsubscribe at any time.",
+    "trashed_at": "2026-11-28T02:22:06+00:00"
+  }
+]

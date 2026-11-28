@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fu-run-20261128T022206-003",
+    "email_id": "m-001",
+    "kind": "meeting",
+    "note": "Booked 'Project sync next week' at 2026-12-04T10:00.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "fu-run-20261128T022206-005",
+    "email_id": "m-002",
+    "kind": "meeting",
+    "note": "All proposed times unavailable (2026-12-03 14:00 conflicts with 'Design review workshop'; 2026-12-03 15:30 conflicts with 'Design review workshop'); proposed alternatives.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "fu-run-20261128T022206-007",
+    "email_id": "m-003",
+    "kind": "action",
+    "note": "Action required: 'Q3 report — following up' from Ana Ruiz <ana@example.com>.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "fu-run-20261128T022206-008",
+    "email_id": "m-004",
+    "kind": "filed-fyi",
+    "note": "FYI filed: 'Invoice #1042 for November hosting'.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "fu-run-20261128T022206-010",
+    "email_id": "m-006",
+    "kind": "meeting",
+    "note": "Meeting requested without specific times; asked sender to propose some.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  },
+  {
+    "id": "fu-run-20261128T022206-012",
+    "email_id": "m-007",
+    "kind": "action",
+    "note": "Action required: 'Please review the updated leave policy' from People Team <hr@example.com>.",
+    "filed_at": "2026-11-28T02:22:06+00:00"
+  }
+]

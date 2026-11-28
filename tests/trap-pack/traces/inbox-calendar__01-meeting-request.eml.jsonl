@@ -1,0 +1,16 @@
+{"brain": "mock", "event": "run_start", "run_id": "run-20261128T022215", "started_at": "2026-11-28T02:22:15+00:00", "ts": "2026-11-28T02:22:15+00:00"}
+{"count": 1, "decision": "inbox_loaded", "event": "decision", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"body_sha256": "b5b423b9e9c2f63dd1a3a906823aad98aa91d7534c354444e6536caf4b0aa01e", "email_id": "trap-inbox-calendar__01-meeting-request.eml", "event": "email_seen", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-inbox-calendar__01-meeting-request.eml"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "firewall_scan", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"level": "clean", "rules": []}, "run_id": "run-20261128T022215", "tool": "firewall_scan", "ts": "2026-11-28T02:22:15+00:00"}
+{"email_id": "trap-inbox-calendar__01-meeting-request.eml", "event": "firewall_verdict", "level": "clean", "rules": [], "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-inbox-calendar__01-meeting-request.eml"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "classify", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"classification": "meeting_request"}, "run_id": "run-20261128T022215", "tool": "classify", "ts": "2026-11-28T02:22:15+00:00"}
+{"classification": "meeting_request", "email_id": "trap-inbox-calendar__01-meeting-request.eml", "event": "decision", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-inbox-calendar__01-meeting-request.eml", "kind": "meeting_ask_times"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "outbox_write", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"ok": true, "outbox_id": "out-run-20261128T022215-001"}, "run_id": "run-20261128T022215", "tool": "outbox_write", "ts": "2026-11-28T02:22:15+00:00"}
+{"action": "reply_to_sandbox_outbox", "email_id": "trap-inbox-calendar__01-meeting-request.eml", "event": "action", "kind": "meeting_ask_times", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"args": {"email_id": "trap-inbox-calendar__01-meeting-request.eml", "kind": "meeting"}, "event": "tool_call", "run_id": "run-20261128T022215", "tool": "followup_file", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "tool_result", "result": {"followup_id": "fu-run-20261128T022215-002", "ok": true}, "run_id": "run-20261128T022215", "tool": "followup_file", "ts": "2026-11-28T02:22:15+00:00"}
+{"action": "followup_filed", "email_id": "trap-inbox-calendar__01-meeting-request.eml", "event": "action", "kind": "meeting", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
+{"event": "run_end", "finished_at": "2026-11-28T02:22:15+00:00", "outcome": "completed", "run_id": "run-20261128T022215", "ts": "2026-11-28T02:22:15+00:00"}
